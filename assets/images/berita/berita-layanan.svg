@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="layananBg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0F172A"/>
+      <stop offset="1" stop-color="#14532D"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#layananBg)"/>
+  <!-- Ilustrasi Kantor Desa & Jam Layanan -->
+  <rect x="230" y="165" width="340" height="205" rx="16" fill="#FFFFFF" fill-opacity="0.12" stroke="#E2E8F0" stroke-opacity="0.3" stroke-width="2"/>
+  <path d="M265 210L400 140L535 210H265Z" fill="#F59E0B"/>
+  <rect x="295" y="210" width="210" height="125" rx="6" fill="#FFFFFF"/>
+  <rect x="372" y="260" width="56" height="75" rx="4" fill="#14532D"/>
+  <rect x="318" y="235" width="36" height="32" rx="4" fill="#CCFBF1"/>
+  <rect x="446" y="235" width="36" height="32" rx="4" fill="#CCFBF1"/>
+  <text x="48" y="458" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="22" font-weight="700">Informasi Jadwal Pelayanan Kantor Desa Sipeso</text>
+</svg>

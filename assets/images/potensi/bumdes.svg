@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="bumdesBg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0F766E"/>
+      <stop offset="1" stop-color="#14532D"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bumdesBg)"/>
+  <rect x="230" y="130" width="340" height="230" rx="20" fill="#FFFFFF" fill-opacity="0.14" stroke="#CCFBF1" stroke-opacity="0.35" stroke-width="2"/>
+  <path d="M270 185H530L515 225H285L270 185Z" fill="#F59E0B"/>
+  <rect x="290" y="225" width="220" height="105" rx="8" fill="#FFFFFF"/>
+  <rect x="320" y="255" width="60" height="45" rx="6" fill="#DCFCE7"/>
+  <rect x="405" y="255" width="75" height="75" rx="6" fill="#14532D"/>
+  <text x="48" y="458" fill="#CCFBF1" font-family="system-ui, sans-serif" font-size="22" font-weight="700">BUMDes &amp; Penguatan Ekonomi Lokal Sipeso</text>
+</svg>

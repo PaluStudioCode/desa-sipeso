@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="kakaoBg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#78350F"/>
+      <stop offset="1" stop-color="#14532D"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#kakaoBg)"/>
+  <circle cx="620" cy="140" r="120" fill="#F59E0B" fill-opacity="0.16"/>
+  <!-- Ilustrasi Buah Kakao -->
+  <ellipse cx="330" cy="235" rx="68" ry="102" transform="rotate(-14 330 235)" fill="#D97706"/>
+  <path d="M312 142C302 205 316 275 348 332M348 138C364 198 362 270 348 332" stroke="#92400E" stroke-width="5" stroke-linecap="round"/>
+  <ellipse cx="458" cy="255" rx="58" ry="88" transform="rotate(16 458 255)" fill="#F59E0B"/>
+  <path d="M472 175C478 230 468 286 444 338" stroke="#B45309" stroke-width="5" stroke-linecap="round"/>
+  <path d="M350 132C390 105 442 110 478 145C430 148 392 148 350 132Z" fill="#4ADE80"/>
+  <text x="48" y="458" fill="#FEF3C7" font-family="system-ui, sans-serif" font-size="22" font-weight="700">Budidaya Kakao Rakyat • Pesisir Barat Donggala</text>
+</svg>

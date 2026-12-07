@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <defs>
+    <linearGradient id="bgSejarah" x1="0" y1="0" x2="800" y2="600" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#DCFCE7"/>
+      <stop offset="1" stop-color="#CCFBF1"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" rx="28" fill="url(#bgSejarah)"/>
+  <!-- Kontur Peta Topografi -->
+  <g stroke="#14532D" stroke-opacity="0.14" stroke-width="2">
+    <path d="M-20 120C140 80 260 180 420 140C580 100 680 40 820 90"/>
+    <path d="M-20 220C160 170 300 280 460 230C620 180 700 140 820 180"/>
+    <path d="M-20 340C180 300 320 390 490 340C650 290 720 260 820 300"/>
+    <path d="M-20 460C180 430 330 510 510 460C670 420 730 400 820 430"/>
+  </g>
+  <!-- Ilustrasi Bukit & Pemukiman Desa -->
+  <path d="M60 460L230 270L380 390L540 220L740 460H60Z" fill="#14532D" fill-opacity="0.88"/>
+  <path d="M180 460L350 300L500 410L640 310L750 460H180Z" fill="#0F766E" fill-opacity="0.82"/>
+  <!-- Rumah Adat / Balai Desa -->
+  <rect x="330" y="388" width="140" height="72" rx="6" fill="#FFFFFF"/>
+  <path d="M312 392L400 336L488 392H312Z" fill="#D97706"/>
+  <rect x="382" y="418" width="36" height="42" rx="4" fill="#14532D"/>
+  <!-- Pin Lokasi -->
+  <circle cx="540" cy="220" r="22" fill="#D97706" fill-opacity="0.22"/>
+  <circle cx="540" cy="220" r="10" fill="#D97706"/>
+  <!-- Label Wilayah -->
+  <rect x="52" y="492" width="696" height="62" rx="16" fill="#FFFFFF" fill-opacity="0.92"/>
+  <text x="82" y="520" fill="#14532D" font-family="system-ui, sans-serif" font-size="18" font-weight="700">Desa Sipeso — Kec. Sindue Tobata, Kab. Donggala</text>
+  <text x="82" y="542" fill="#475569" font-family="system-ui, sans-serif" font-size="14">Perda Kab. Donggala No. 24 Tahun 2007 • Luas ±37,96 km² • Sulawesi Tengah</text>
+</svg>

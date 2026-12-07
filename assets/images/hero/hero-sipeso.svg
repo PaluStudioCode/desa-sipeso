@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="800" y1="0" x2="800" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B3B24"/>
+      <stop offset="0.45" stop-color="#14532D"/>
+      <stop offset="0.82" stop-color="#0F766E"/>
+      <stop offset="1" stop-color="#0A2E2A"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1220 220) rotate(90) scale(280 340)">
+      <stop stop-color="#FDE68A" stop-opacity="0.45"/>
+      <stop offset="0.5" stop-color="#F59E0B" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#F59E0B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="waterFall" x1="1120" y1="360" x2="1120" y2="760" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E0F2FE" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#5EEAD4" stop-opacity="0.45"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#sky)"/>
+  <rect width="1600" height="900" fill="url(#sunGlow)"/>
+  <!-- Awan Halus -->
+  <ellipse cx="420" cy="180" rx="220" ry="38" fill="#FFFFFF" fill-opacity="0.06"/>
+  <ellipse cx="1020" cy="150" rx="260" ry="42" fill="#FFFFFF" fill-opacity="0.07"/>
+  <!-- Pegunungan Jauh -->
+  <path d="M0 540L210 380L430 470L690 310L960 440L1230 280L1460 390L1600 340V900H0V540Z" fill="#0F4428" fill-opacity="0.72"/>
+  <!-- Perbukitan Tengah -->
+  <path d="M0 630L280 470L540 560L830 410L1090 500L1340 390L1600 490V900H0V630Z" fill="#134E4A" fill-opacity="0.78"/>
+  <!-- Air Terjun Sipeso di Bukit Kanan -->
+  <path d="M1085 450C1095 540 1075 630 1060 760H1165C1145 630 1135 540 1142 450H1085Z" fill="url(#waterFall)"/>
+  <ellipse cx="1112" cy="760" rx="125" ry="26" fill="#99F6E4" fill-opacity="0.32"/>
+  <!-- Lapisan Kebun Depan -->
+  <path d="M0 720C240 650 510 660 770 725C1030 790 1310 735 1600 680V900H0V720Z" fill="#0B2E1E"/>
+  <path d="M0 780C320 735 620 760 920 805C1200 845 1420 810 1600 775V900H0V780Z" fill="#071F15"/>
+  <!-- Siluet Pohon Kelapa -->
+  <g fill="#061911" opacity="0.85">
+    <path d="M185 830Q195 720 210 645L222 648Q208 725 202 830Z"/>
+    <path d="M214 648C178 632 145 642 128 666C158 656 184 654 214 648Z"/>
+    <path d="M214 648C188 612 155 602 132 612C162 622 188 632 214 648Z"/>
+    <path d="M216 648C242 612 276 608 298 625C268 628 242 634 216 648Z"/>
+    <path d="M216 648C252 638 286 654 302 678C272 666 246 658 216 648Z"/>
+  </g>
+</svg>

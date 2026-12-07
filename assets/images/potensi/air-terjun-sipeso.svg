@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" fill="none">
+  <defs>
+    <linearGradient id="wfSky" x1="480" y1="0" x2="480" y2="540" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0F766E"/>
+      <stop offset="1" stop-color="#14532D"/>
+    </linearGradient>
+    <linearGradient id="stream" x1="480" y1="110" x2="480" y2="440" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F0FDFA"/>
+      <stop offset="0.6" stop-color="#99F6E4"/>
+      <stop offset="1" stop-color="#2DD4BF"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#wfSky)"/>
+  <circle cx="760" cy="110" r="85" fill="#FEF3C7" fill-opacity="0.22"/>
+  <!-- Tebing Kiri & Kanan -->
+  <path d="M0 160L260 110L410 180L380 460H0V160Z" fill="#0B3B24"/>
+  <path d="M960 140L700 100L555 180L590 460H960V140Z" fill="#0E442A"/>
+  <!-- Aliran Air Terjun -->
+  <path d="M405 160H560C552 260 578 360 595 450H375C392 360 412 260 405 160Z" fill="url(#stream)"/>
+  <path d="M450 175V430M495 175V435M530 190V430" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="6" stroke-linecap="round"/>
+  <!-- Kolam & Kabut Air -->
+  <rect y="435" width="960" height="105" fill="#115E59"/>
+  <ellipse cx="485" cy="445" rx="190" ry="26" fill="#CCFBF1" fill-opacity="0.6"/>
+  <ellipse cx="485" cy="458" rx="260" ry="18" fill="#99F6E4" fill-opacity="0.28"/>
+  <text x="48" y="498" fill="#F0FDFA" font-family="system-ui, sans-serif" font-size="22" font-weight="700">Air Terjun Desa Sipeso • Ekowisata Sindue Tobata</text>
+</svg>

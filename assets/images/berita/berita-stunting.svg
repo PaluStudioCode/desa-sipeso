@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="stuntingBg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0F766E"/>
+      <stop offset="1" stop-color="#14532D"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#stuntingBg)"/>
+  <circle cx="400" cy="215" r="105" fill="#FFFFFF" fill-opacity="0.14"/>
+  <!-- Ikon Kesehatan & Keluarga -->
+  <path d="M400 285C400 285 322 238 322 186C322 158 344 138 370 138C386 138 396 146 400 156C404 146 414 138 430 138C456 138 478 158 478 186C478 238 400 285 400 285Z" fill="#FEF3C7"/>
+  <path d="M388 188H412V200H424V224H412V236H388V224H376V200H388V188Z" fill="#14532D"/>
+  <text x="48" y="458" fill="#F0FDFA" font-family="system-ui, sans-serif" font-size="22" font-weight="700">Program Posyandu &amp; Pencegahan Stunting Desa Sipeso</text>
+</svg>

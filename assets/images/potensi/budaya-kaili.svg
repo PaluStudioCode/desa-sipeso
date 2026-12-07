@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="kailiBg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#92400E"/>
+      <stop offset="0.55" stop-color="#14532D"/>
+      <stop offset="1" stop-color="#0F172A"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#kailiBg)"/>
+  <!-- Motif Geometris Terinspirasi Tenun Tradisional Donggala -->
+  <g stroke="#FBBF24" stroke-opacity="0.35" stroke-width="3">
+    <path d="M0 90L80 50L160 90L240 50L320 90L400 50L480 90L560 50L640 90L720 50L800 90"/>
+    <path d="M0 400L80 360L160 400L240 360L320 400L400 360L480 400L560 360L640 400L720 360L800 400"/>
+  </g>
+  <!-- Ornamen Rumah Adat & Kebersamaan -->
+  <path d="M230 285L400 165L570 285H230Z" fill="#D97706"/>
+  <rect x="275" y="285" width="250" height="90" rx="8" fill="#FEF3C7"/>
+  <rect x="372" y="318" width="56" height="57" rx="4" fill="#14532D"/>
+  <text x="48" y="458" fill="#FEF3C7" font-family="system-ui, sans-serif" font-size="22" font-weight="700">Kearifan Lokal &amp; Budaya Suku Kaili</text>
+</svg>
